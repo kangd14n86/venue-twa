@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ikon foreground: belah ketupat emas (◆) di tengah, gaya brand Check Venue -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#C9A84C"
+        android:pathData="M54,28 L80,54 L54,80 L28,54 Z" />
+    <path
+        android:fillColor="#07070A"
+        android:pathData="M54,40 L68,54 L54,68 L40,54 Z" />
+    <path
+        android:fillColor="#C9A84C"
+        android:pathData="M54,47 L61,54 L54,61 L47,54 Z" />
+</vector>

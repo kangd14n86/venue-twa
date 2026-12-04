@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="statusBarColor">#07070A</color>
+    <color name="navBarColor">#07070A</color>
+    <color name="splashBackground">#07070A</color>
+    <color name="gold">#C9A84C</color>
+    <color name="ic_launcher_background">#07070A</color>
+</resources>
