@@ -54,6 +54,13 @@
             </intent-filter>
         </activity>
 
+        <!-- Fallback WebView bila verifikasi TWA gagal (wajib dideklarasikan;
+             tanpa ini aplikasi crash dengan ActivityNotFoundException) -->
+        <activity
+            android:name="com.google.androidbrowserhelper.trusted.WebViewFallbackActivity"
+            android:exported="false"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden" />
+
         <!-- FileProvider untuk splash screen TWA -->
         <provider
             android:name="androidx.core.content.FileProvider"
