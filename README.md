@@ -7,7 +7,7 @@ TWA membuka Chrome asli secara fullscreen, jadi login Google (Firebase)
 berjalan normal — tidak seperti WebView tertanam yang bisa ditolak Google.
 
 - Package: `com.lotus.venue`
-- Min SDK 26, target SDK 34
+- Min SDK 26, target SDK 35
 - Build: GitHub Actions (`.github/workflows/build.yml`), signing dari Secrets:
   `KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS`, `KEY_PASSWORD`
 - Verifikasi kepemilikan (menghilangkan address bar): `assetlinks.json`
