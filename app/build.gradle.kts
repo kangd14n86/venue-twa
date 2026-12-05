@@ -4,14 +4,14 @@ plugins {
 
 android {
     namespace = "com.lotus.venue"
-    compileSdk = 34
+    compileSdk = 35
 
     defaultConfig {
         applicationId = "com.lotus.venue"
         minSdk = 26
-        targetSdk = 34
-        versionCode = 1
-        versionName = "1.0"
+        targetSdk = 35
+        versionCode = 2
+        versionName = "1.1"
     }
     // Signing rilis dari environment CI (GitHub Secrets). Tanpa env ini,
     // build release tidak ditandatangani — build debug tidak terpengaruh.
