@@ -1,17 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Ikon foreground: belah ketupat emas (◆) di tengah, gaya brand Check Venue -->
+<!-- Ikon BEO Sales: bunga lotus emas-putih 3D glass di atas latar hitam AMOLED -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="108dp"
-    android:height="108dp"
-    android:viewportWidth="108"
-    android:viewportHeight="108">
-    <path
-        android:fillColor="#C9A84C"
-        android:pathData="M54,28 L80,54 L54,80 L28,54 Z" />
-    <path
-        android:fillColor="#07070A"
-        android:pathData="M54,40 L68,54 L54,68 L40,54 Z" />
-    <path
-        android:fillColor="#C9A84C"
-        android:pathData="M54,47 L61,54 L54,61 L47,54 Z" />
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- kelopak kiri luar -->
+    <path android:fillColor="#8A6D1F" android:pathData="M54,66 C40,62 28,52 24,38 C38,40 50,50 54,66 Z"/>
+    <!-- kelopak kanan luar -->
+    <path android:fillColor="#8A6D1F" android:pathData="M54,66 C68,62 80,52 84,38 C70,40 58,50 54,66 Z"/>
+    <!-- kelopak kiri dalam -->
+    <path android:fillColor="#C9A84C" android:pathData="M54,68 C44,62 37,51 37,38 C47,43 53,54 54,68 Z"/>
+    <!-- kelopak kanan dalam -->
+    <path android:fillColor="#C9A84C" android:pathData="M54,68 C64,62 71,51 71,38 C61,43 55,54 54,68 Z"/>
+    <!-- kelopak tengah -->
+    <path android:fillColor="#F5C542" android:pathData="M54,70 C47,60 46,46 54,33 C62,46 61,60 54,70 Z"/>
+    <!-- highlight kaca kelopak tengah -->
+    <path android:fillColor="#FFF3C4" android:pathData="M54,66 C50,58 50,48 54,40 C56,48 56,58 54,66 Z"/>
+    <!-- dasar lotus -->
+    <path android:fillColor="#E8D9A0" android:pathData="M30,72 C40,79 68,79 78,72 C72,82 36,82 30,72 Z"/>
 </vector>
