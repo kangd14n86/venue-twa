@@ -4,12 +4,12 @@ plugins {
 
 android {
     namespace = "com.lotus.venue"
-    compileSdk = 35
+    compileSdk = 34
 
     defaultConfig {
         applicationId = "com.lotus.venue"
         minSdk = 26
-        targetSdk = 35
+        targetSdk = 34
         versionCode = 2
         versionName = "1.1"
     }

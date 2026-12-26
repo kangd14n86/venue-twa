@@ -17,7 +17,7 @@
 
             <meta-data
                 android:name="android.support.customtabs.trusted.DEFAULT_URL"
-                android:value="https://lotus-garden-hotel.github.io/BEO/venue" />
+                android:value="https://lotus-garden-hotel.github.io/BEO/sales.html" />
             <meta-data
                 android:name="android.support.customtabs.trusted.STATUS_BAR_COLOR"
                 android:resource="@color/statusBarColor" />
@@ -50,16 +50,9 @@
                 <data
                     android:scheme="https"
                     android:host="lotus-garden-hotel.github.io"
-                    android:pathPrefix="/BEO/venue" />
+                    android:pathPrefix="/BEO/sales.html" />
             </intent-filter>
         </activity>
-
-        <!-- Fallback WebView bila verifikasi TWA gagal (wajib dideklarasikan;
-             tanpa ini aplikasi crash dengan ActivityNotFoundException) -->
-        <activity
-            android:name="com.google.androidbrowserhelper.trusted.WebViewFallbackActivity"
-            android:exported="false"
-            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden" />
 
         <!-- FileProvider untuk splash screen TWA -->
         <provider
